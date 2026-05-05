@@ -1,0 +1,4 @@
+db.pokemons.find()
+show collections
+use nest-pokemon
+show dbs
